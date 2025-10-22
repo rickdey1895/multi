@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand utilities */
+.bg-primary { background-color: #0052CC; }
+.text-primary { color: #0052CC; }
+.bg-accent { background-color: #FFD60A; }
+.text-accent { color: #FFD60A; }
